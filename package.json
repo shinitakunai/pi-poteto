@@ -1,9 +1,10 @@
 {
-  "name": "pi-poteto-delegation-prototype",
+  "name": "pi-poteto-decision-prototypes",
   "private": true,
   "version": "0.0.0-prototype",
   "type": "module",
   "scripts": {
-    "prototype": "node prototype/delegation-isolation/run.mjs"
+    "prototype": "node prototype/delegation-isolation/run.mjs",
+    "prototype:workflow": "node prototype/workflow-ledger-persistence/run.mjs"
   }
 }

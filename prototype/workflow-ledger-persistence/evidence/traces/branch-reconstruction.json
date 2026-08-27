@@ -1,0 +1,381 @@
+{
+  "firstTaskAncestry": {
+    "enableEntryId": "00000003",
+    "firstTaskEntryId": "00000004",
+    "firstTaskParentId": "00000003"
+  },
+  "sessions": {
+    "original": {
+      "file": "<session:original>"
+    },
+    "clone": {
+      "file": "<session:clone>"
+    },
+    "fork-before-first-task": {
+      "file": "<session:fork-before-first-task>"
+    },
+    "new-session": {
+      "file": "<session:new-session>"
+    },
+    "custom-only-source": {
+      "file": "<session:custom-only-source>"
+    },
+    "custom-only-clone": {
+      "file": "<session:custom-only-clone>"
+    },
+    "custom-only-new": {
+      "file": "<session:custom-only-new>"
+    },
+    "untrusted": {
+      "file": "<session:untrusted>"
+    },
+    "compact-prompt-session": {
+      "file": "<session:compact-prompt-session>"
+    },
+    "full-prompt-session": {
+      "file": "<session:full-prompt-session>"
+    },
+    "moved-prompt-session": {
+      "file": "<session:moved-prompt-session>"
+    },
+    "invalid-resource-session": {
+      "file": "<session:invalid-resource-session>"
+    }
+  },
+  "originalActiveBranch": {
+    "leafId": "0000003a",
+    "mode": {
+      "enabled": true,
+      "instructionSetSha256": "4efa557d8f6c0a316d1285f0683d12a311365a781972f3cc02c15e531948fd2a",
+      "packageRoot": "<scratch>/install-main"
+    },
+    "workflowReceipts": [
+      {
+        "id": "00000008",
+        "parentId": "00000007",
+        "data": {
+          "schemaVersion": 1,
+          "outcome": "created",
+          "action": "create",
+          "changed": true,
+          "phaseId": "build",
+          "phaseVersion": 1,
+          "beforeHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "afterHash": "2198a83270b67f85830e9f4348c526a5f649d4eeba6c120935ff299a894ec27b"
+        }
+      },
+      {
+        "id": "0000000d",
+        "parentId": "0000000c",
+        "data": {
+          "schemaVersion": 1,
+          "outcome": "updated",
+          "action": "update",
+          "changed": true,
+          "phaseId": "build",
+          "phaseVersion": 2,
+          "beforeHash": "2198a83270b67f85830e9f4348c526a5f649d4eeba6c120935ff299a894ec27b",
+          "afterHash": "2400fd43ad0e384b6fc8ec0e720be053b750767e262ab0ed8583f1938beaa5f7"
+        }
+      },
+      {
+        "id": "00000012",
+        "parentId": "00000011",
+        "data": {
+          "schemaVersion": 1,
+          "outcome": "completed",
+          "action": "complete",
+          "changed": true,
+          "phaseId": "build",
+          "phaseVersion": 3,
+          "beforeHash": "2400fd43ad0e384b6fc8ec0e720be053b750767e262ab0ed8583f1938beaa5f7",
+          "afterHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482"
+        }
+      },
+      {
+        "id": "00000017",
+        "parentId": "00000016",
+        "data": {
+          "schemaVersion": 1,
+          "outcome": "unchanged",
+          "action": "complete",
+          "changed": false,
+          "phaseId": "build",
+          "phaseVersion": 3,
+          "beforeHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482",
+          "afterHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482"
+        }
+      },
+      {
+        "id": "0000001c",
+        "parentId": "0000001b",
+        "data": {
+          "schemaVersion": 1,
+          "outcome": "created",
+          "action": "create",
+          "changed": true,
+          "phaseId": "review",
+          "phaseVersion": 1,
+          "beforeHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482",
+          "afterHash": "e4e29409ce60ddf8f38d71d7451f04e2188fe68013a2ccf571c541d65b142847"
+        }
+      },
+      {
+        "id": "00000021",
+        "parentId": "00000020",
+        "data": {
+          "schemaVersion": 1,
+          "outcome": "cancelled",
+          "action": "cancel",
+          "changed": true,
+          "phaseId": "review",
+          "phaseVersion": 2,
+          "beforeHash": "e4e29409ce60ddf8f38d71d7451f04e2188fe68013a2ccf571c541d65b142847",
+          "afterHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead"
+        }
+      },
+      {
+        "id": "00000026",
+        "parentId": "00000025",
+        "data": {
+          "schemaVersion": 1,
+          "outcome": "conflict",
+          "action": "update",
+          "changed": false,
+          "phaseId": "build",
+          "phaseVersion": 3,
+          "beforeHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+          "afterHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead"
+        }
+      },
+      {
+        "id": "0000002b",
+        "parentId": "0000002a",
+        "data": {
+          "schemaVersion": 1,
+          "outcome": "listed",
+          "action": "list",
+          "changed": false,
+          "beforeHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+          "afterHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead"
+        }
+      }
+    ]
+  },
+  "customEntryAncestry": [
+    {
+      "id": "00000003",
+      "parentId": "00000002",
+      "customType": "poteto-mode-v1",
+      "data": {
+        "schemaVersion": 1,
+        "enabled": true,
+        "reason": "explicit-enable",
+        "instructionSetSha256": "4efa557d8f6c0a316d1285f0683d12a311365a781972f3cc02c15e531948fd2a",
+        "packageRoot": "<scratch>/install-main"
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "00000008",
+      "parentId": "00000007",
+      "customType": "poteto-workflow-receipt-v1",
+      "data": {
+        "schemaVersion": 1,
+        "outcome": "created",
+        "action": "create",
+        "changed": true,
+        "phaseId": "build",
+        "phaseVersion": 1,
+        "beforeHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "afterHash": "2198a83270b67f85830e9f4348c526a5f649d4eeba6c120935ff299a894ec27b"
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "0000000d",
+      "parentId": "0000000c",
+      "customType": "poteto-workflow-receipt-v1",
+      "data": {
+        "schemaVersion": 1,
+        "outcome": "updated",
+        "action": "update",
+        "changed": true,
+        "phaseId": "build",
+        "phaseVersion": 2,
+        "beforeHash": "2198a83270b67f85830e9f4348c526a5f649d4eeba6c120935ff299a894ec27b",
+        "afterHash": "2400fd43ad0e384b6fc8ec0e720be053b750767e262ab0ed8583f1938beaa5f7"
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "00000012",
+      "parentId": "00000011",
+      "customType": "poteto-workflow-receipt-v1",
+      "data": {
+        "schemaVersion": 1,
+        "outcome": "completed",
+        "action": "complete",
+        "changed": true,
+        "phaseId": "build",
+        "phaseVersion": 3,
+        "beforeHash": "2400fd43ad0e384b6fc8ec0e720be053b750767e262ab0ed8583f1938beaa5f7",
+        "afterHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482"
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "00000017",
+      "parentId": "00000016",
+      "customType": "poteto-workflow-receipt-v1",
+      "data": {
+        "schemaVersion": 1,
+        "outcome": "unchanged",
+        "action": "complete",
+        "changed": false,
+        "phaseId": "build",
+        "phaseVersion": 3,
+        "beforeHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482",
+        "afterHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482"
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "0000001c",
+      "parentId": "0000001b",
+      "customType": "poteto-workflow-receipt-v1",
+      "data": {
+        "schemaVersion": 1,
+        "outcome": "created",
+        "action": "create",
+        "changed": true,
+        "phaseId": "review",
+        "phaseVersion": 1,
+        "beforeHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482",
+        "afterHash": "e4e29409ce60ddf8f38d71d7451f04e2188fe68013a2ccf571c541d65b142847"
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "00000021",
+      "parentId": "00000020",
+      "customType": "poteto-workflow-receipt-v1",
+      "data": {
+        "schemaVersion": 1,
+        "outcome": "cancelled",
+        "action": "cancel",
+        "changed": true,
+        "phaseId": "review",
+        "phaseVersion": 2,
+        "beforeHash": "e4e29409ce60ddf8f38d71d7451f04e2188fe68013a2ccf571c541d65b142847",
+        "afterHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead"
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "00000026",
+      "parentId": "00000025",
+      "customType": "poteto-workflow-receipt-v1",
+      "data": {
+        "schemaVersion": 1,
+        "outcome": "conflict",
+        "action": "update",
+        "changed": false,
+        "phaseId": "build",
+        "phaseVersion": 3,
+        "beforeHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+        "afterHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead"
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "0000002b",
+      "parentId": "0000002a",
+      "customType": "poteto-workflow-receipt-v1",
+      "data": {
+        "schemaVersion": 1,
+        "outcome": "listed",
+        "action": "list",
+        "changed": false,
+        "beforeHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+        "afterHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead"
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "00000033",
+      "parentId": "0000002d",
+      "customType": "poteto-mode-v1",
+      "data": {
+        "schemaVersion": 1,
+        "enabled": false,
+        "reason": "explicit-disable"
+      },
+      "onActiveBranch": false
+    },
+    {
+      "id": "00000034",
+      "parentId": "0000002d",
+      "customType": "poteto-branch-anchor-v1",
+      "data": {
+        "schemaVersion": 1,
+        "selectedLeafId": "0000002d",
+        "modeEnabled": true
+      },
+      "onActiveBranch": true
+    },
+    {
+      "id": "00000037",
+      "parentId": "00000033",
+      "customType": "poteto-branch-anchor-v1",
+      "data": {
+        "schemaVersion": 1,
+        "selectedLeafId": "00000033",
+        "modeEnabled": false
+      },
+      "onActiveBranch": false
+    },
+    {
+      "id": "0000003a",
+      "parentId": "00000036",
+      "customType": "poteto-branch-anchor-v1",
+      "data": {
+        "schemaVersion": 1,
+        "selectedLeafId": "00000036",
+        "modeEnabled": true
+      },
+      "onActiveBranch": true
+    }
+  ],
+  "treeDivergence": {
+    "activePromptContainsMode": true,
+    "disabledPromptContainsMode": false,
+    "projectLedgerHashBeforeTree": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+    "projectLedgerHashAfterTree": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead"
+  },
+  "customOnly": {
+    "completedBranch": {
+      "id": "custom",
+      "status": "completed",
+      "version": 2
+    },
+    "cancelledBranch": {
+      "id": "custom",
+      "status": "cancelled",
+      "version": 2
+    },
+    "cloneBranch": [
+      {
+        "id": "custom",
+        "status": "open",
+        "version": 1
+      },
+      {
+        "id": "custom",
+        "status": "cancelled",
+        "version": 2
+      }
+    ],
+    "newSessionHasState": false
+  }
+}

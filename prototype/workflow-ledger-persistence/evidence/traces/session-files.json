@@ -1,0 +1,74 @@
+[
+  {
+    "alias": "clone",
+    "source": "<session:clone>",
+    "artifact": "sessions/clone.jsonl",
+    "canonicalization": "entry ids, timestamps, session ids, and absolute paths mapped deterministically; ancestry and payload bytes preserved semantically",
+    "bytes": 23280,
+    "sha256": "09094a3f66178d57eb1a57da56e4cdb039c9f04033dce20279628e47fddd9fd5"
+  },
+  {
+    "alias": "compact-prompt-session",
+    "source": "<session:compact-prompt-session>",
+    "artifact": "sessions/compact-prompt-session.jsonl",
+    "canonicalization": "entry ids, timestamps, session ids, and absolute paths mapped deterministically; ancestry and payload bytes preserved semantically",
+    "bytes": 2506,
+    "sha256": "775f4dc3729d9a60cb53a3f84d9c22ee04f47b1797d511cd0a28f335208faccd"
+  },
+  {
+    "alias": "custom-only-clone",
+    "source": "<session:custom-only-clone>",
+    "artifact": "sessions/custom-only-clone.jsonl",
+    "canonicalization": "entry ids, timestamps, session ids, and absolute paths mapped deterministically; ancestry and payload bytes preserved semantically",
+    "bytes": 1024,
+    "sha256": "f3804e34b6e91de3771ce6f33cb37f4757e14891bbd8974c6c0ca2f153852c8c"
+  },
+  {
+    "alias": "custom-only-source",
+    "source": "<session:custom-only-source>",
+    "artifact": "sessions/custom-only-source.jsonl",
+    "canonicalization": "entry ids, timestamps, session ids, and absolute paths mapped deterministically; ancestry and payload bytes preserved semantically",
+    "bytes": 1135,
+    "sha256": "abd013cc163480221195938fdba69bfeb4d26632c18dd8f49f4b061d24a43fe1"
+  },
+  {
+    "alias": "full-prompt-session",
+    "source": "<session:full-prompt-session>",
+    "artifact": "sessions/full-prompt-session.jsonl",
+    "canonicalization": "entry ids, timestamps, session ids, and absolute paths mapped deterministically; ancestry and payload bytes preserved semantically",
+    "bytes": 2491,
+    "sha256": "da920b8eade5b078e2c41afcd6acceeb42ccc1073c5e4ca6df2aa2bb438aa120"
+  },
+  {
+    "alias": "invalid-resource-session",
+    "source": "<session:invalid-resource-session>",
+    "artifact": "sessions/invalid-resource-session.jsonl",
+    "canonicalization": "entry ids, timestamps, session ids, and absolute paths mapped deterministically; ancestry and payload bytes preserved semantically",
+    "bytes": 1306,
+    "sha256": "428b9fa2127805a88af9ab6ea77658014c376593efb43dfcdc2d81c4f445f9d0"
+  },
+  {
+    "alias": "moved-prompt-session",
+    "source": "<session:moved-prompt-session>",
+    "artifact": "sessions/moved-prompt-session.jsonl",
+    "canonicalization": "entry ids, timestamps, session ids, and absolute paths mapped deterministically; ancestry and payload bytes preserved semantically",
+    "bytes": 1287,
+    "sha256": "afe2135022ede0f016b8a9e4b8904da0ed6fb20d256b6de157d4a64ad3c6801f"
+  },
+  {
+    "alias": "original",
+    "source": "<session:original>",
+    "artifact": "sessions/original.jsonl",
+    "canonicalization": "entry ids, timestamps, session ids, and absolute paths mapped deterministically; ancestry and payload bytes preserved semantically",
+    "bytes": 25059,
+    "sha256": "025dfc5a1db05d23c084b7a60a02a6153dbba6b859a900d84e35debb3d768c55"
+  },
+  {
+    "alias": "untrusted",
+    "source": "<session:untrusted>",
+    "artifact": "sessions/untrusted.jsonl",
+    "canonicalization": "entry ids, timestamps, session ids, and absolute paths mapped deterministically; ancestry and payload bytes preserved semantically",
+    "bytes": 5096,
+    "sha256": "ec7771083be45ee6ad367c08669f1b62256d03fd94c6ee27de3db203e77f801c"
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "alternative": "custom session entries only",
+    "observedStrengths": [
+      "branch-correct in one JSONL",
+      "reload/resume reconstruction",
+      "fork and clone copy selected ancestry",
+      "no project-file writer"
+    ],
+    "observedFailures": [
+      "new sessions start empty",
+      "no cross-session project head",
+      "not a reviewable shared project artifact",
+      "session deletion deletes the only ledger"
+    ],
+    "verdict": "reject for workflow phases; choose for sticky mode"
+  },
+  {
+    "alternative": "reviewable project ledger only",
+    "observedStrengths": [
+      "cross-session visibility",
+      "ordinary JSON diff",
+      "atomic rename and optimistic conflicts",
+      "independent of session deletion"
+    ],
+    "observedFailures": [
+      "tree navigation does not rewind bytes",
+      "fork and clone share the same file",
+      "branch-local mode divergence is impossible",
+      "writable workers need checkout isolation"
+    ],
+    "verdict": "reject as the only store"
+  },
+  {
+    "alternative": "hybrid with single authority per state kind",
+    "observedStrengths": [
+      "session entries own mode and branch receipts",
+      "project file owns shared phases",
+      "divergence is explicit instead of silently merged",
+      "trust can gate the project adapter without becoming a sandbox"
+    ],
+    "observedFailures": [
+      "project phases cannot promise transparent session-branch rollback",
+      "requires lock, CAS, atomic writer, and conflict UI"
+    ],
+    "verdict": "recommend"
+  }
+]

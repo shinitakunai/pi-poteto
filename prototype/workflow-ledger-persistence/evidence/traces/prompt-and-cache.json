@@ -1,0 +1,226 @@
+{
+  "compact": {
+    "stableFirst": {
+      "sha256": "92ae67a2c94126c26200f75ded66045ac27131586ef3468f1a34a8a3f85ca309",
+      "bytes": 9594,
+      "usage": {
+        "input": 2704,
+        "output": 9,
+        "cacheRead": 0,
+        "cacheWrite": 2704,
+        "totalTokens": 5417,
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0
+        }
+      }
+    },
+    "stableSecond": {
+      "sha256": "92ae67a2c94126c26200f75ded66045ac27131586ef3468f1a34a8a3f85ca309",
+      "bytes": 9594,
+      "usage": {
+        "input": 315,
+        "output": 9,
+        "cacheRead": 2405,
+        "cacheWrite": 316,
+        "totalTokens": 3045,
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0
+        }
+      }
+    },
+    "changed": {
+      "sha256": "8d11bc4da390e12e599f74d7a5b86ce26e7e416dc889d2e40cb6af25903c4876",
+      "bytes": 9594,
+      "usage": {
+        "input": 484,
+        "output": 9,
+        "cacheRead": 2259,
+        "cacheWrite": 484,
+        "totalTokens": 3236,
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0
+        }
+      }
+    },
+    "injections": [
+      {
+        "event": "before_agent_start",
+        "sessionId": "compact-fixture",
+        "sessionFile": "<session:compact-prompt-session>",
+        "leafId": "00000050",
+        "modeEnabled": true,
+        "strategy": "compact",
+        "instructionSetSha256": "4efa557d8f6c0a316d1285f0683d12a311365a781972f3cc02c15e531948fd2a",
+        "basePromptSha256": "e8cdda1c09b62b14e2b5d7cfd82ba7a99ed37856f80f71f70e7c1aabc0a6dd2e",
+        "injectedPromptSha256": "4ec959e02ec738cc8b22859e2731fd52e5ca68833206956bd02cb30d0a60a88e",
+        "finalPromptSha256": "92ae67a2c94126c26200f75ded66045ac27131586ef3468f1a34a8a3f85ca309",
+        "injectedBytes": 606
+      },
+      {
+        "event": "before_agent_start",
+        "sessionId": "compact-fixture",
+        "sessionFile": "<session:compact-prompt-session>",
+        "leafId": "00000052",
+        "modeEnabled": true,
+        "strategy": "compact",
+        "instructionSetSha256": "4efa557d8f6c0a316d1285f0683d12a311365a781972f3cc02c15e531948fd2a",
+        "basePromptSha256": "e8cdda1c09b62b14e2b5d7cfd82ba7a99ed37856f80f71f70e7c1aabc0a6dd2e",
+        "injectedPromptSha256": "4ec959e02ec738cc8b22859e2731fd52e5ca68833206956bd02cb30d0a60a88e",
+        "finalPromptSha256": "92ae67a2c94126c26200f75ded66045ac27131586ef3468f1a34a8a3f85ca309",
+        "injectedBytes": 606
+      },
+      {
+        "event": "before_agent_start",
+        "sessionId": "compact-fixture",
+        "sessionFile": "<session:compact-prompt-session>",
+        "leafId": "00000054",
+        "modeEnabled": true,
+        "strategy": "compact",
+        "instructionSetSha256": "ac79f6861790bf239bdf2dbd17224fdfce42fc6056a1e32cb0fee81796d961cf",
+        "basePromptSha256": "e8cdda1c09b62b14e2b5d7cfd82ba7a99ed37856f80f71f70e7c1aabc0a6dd2e",
+        "injectedPromptSha256": "952ad190843d48081dacb6ebf2a9622e8e6dab3b516815fb916d9af9de94a56f",
+        "finalPromptSha256": "8d11bc4da390e12e599f74d7a5b86ce26e7e416dc889d2e40cb6af25903c4876",
+        "injectedBytes": 606
+      }
+    ]
+  },
+  "full": {
+    "stableFirst": {
+      "sha256": "361d6ca376dd168a63fda384f574cc72dfeb19197dac662f47a74d4af6b046a1",
+      "bytes": 10464,
+      "usage": {
+        "input": 2921,
+        "output": 8,
+        "cacheRead": 0,
+        "cacheWrite": 2921,
+        "totalTokens": 5850,
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0
+        }
+      }
+    },
+    "stableSecond": {
+      "sha256": "361d6ca376dd168a63fda384f574cc72dfeb19197dac662f47a74d4af6b046a1",
+      "bytes": 10464,
+      "usage": {
+        "input": 315,
+        "output": 8,
+        "cacheRead": 2622,
+        "cacheWrite": 315,
+        "totalTokens": 3260,
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0
+        }
+      }
+    },
+    "changed": {
+      "sha256": "bc12fb34b969508af653c31f21500f7d2be493e1f2f5e39dd90db332de101fc4",
+      "bytes": 10504,
+      "usage": {
+        "input": 710,
+        "output": 8,
+        "cacheRead": 2259,
+        "cacheWrite": 710,
+        "totalTokens": 3687,
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0
+        }
+      }
+    },
+    "injections": [
+      {
+        "event": "before_agent_start",
+        "sessionId": "full-fixture",
+        "sessionFile": "<session:full-prompt-session>",
+        "leafId": "00000059",
+        "modeEnabled": true,
+        "strategy": "full",
+        "instructionSetSha256": "4efa557d8f6c0a316d1285f0683d12a311365a781972f3cc02c15e531948fd2a",
+        "basePromptSha256": "e8cdda1c09b62b14e2b5d7cfd82ba7a99ed37856f80f71f70e7c1aabc0a6dd2e",
+        "injectedPromptSha256": "2cede5c3cf42dd4371838dee868d64c4aaa3f2354ce1fcedd627dcae96dbfc43",
+        "finalPromptSha256": "361d6ca376dd168a63fda384f574cc72dfeb19197dac662f47a74d4af6b046a1",
+        "injectedBytes": 1476
+      },
+      {
+        "event": "before_agent_start",
+        "sessionId": "full-fixture",
+        "sessionFile": "<session:full-prompt-session>",
+        "leafId": "0000005b",
+        "modeEnabled": true,
+        "strategy": "full",
+        "instructionSetSha256": "4efa557d8f6c0a316d1285f0683d12a311365a781972f3cc02c15e531948fd2a",
+        "basePromptSha256": "e8cdda1c09b62b14e2b5d7cfd82ba7a99ed37856f80f71f70e7c1aabc0a6dd2e",
+        "injectedPromptSha256": "2cede5c3cf42dd4371838dee868d64c4aaa3f2354ce1fcedd627dcae96dbfc43",
+        "finalPromptSha256": "361d6ca376dd168a63fda384f574cc72dfeb19197dac662f47a74d4af6b046a1",
+        "injectedBytes": 1476
+      },
+      {
+        "event": "before_agent_start",
+        "sessionId": "full-fixture",
+        "sessionFile": "<session:full-prompt-session>",
+        "leafId": "0000005d",
+        "modeEnabled": true,
+        "strategy": "full",
+        "instructionSetSha256": "2726f4a76a93e45b28a0e4f89a9ca4c06eb488dd219bfcb7720f5829c0fcfa25",
+        "basePromptSha256": "e8cdda1c09b62b14e2b5d7cfd82ba7a99ed37856f80f71f70e7c1aabc0a6dd2e",
+        "injectedPromptSha256": "a0493511a67f04b23aa52ff75208a429b910661d744ba60270d806b416783e83",
+        "finalPromptSha256": "bc12fb34b969508af653c31f21500f7d2be493e1f2f5e39dd90db332de101fc4",
+        "injectedBytes": 1516
+      }
+    ]
+  },
+  "moved": {
+    "contentInstructionHashMatchesOriginal": true,
+    "oldPromptSha256": "92ae67a2c94126c26200f75ded66045ac27131586ef3468f1a34a8a3f85ca309",
+    "movedPromptSha256": "9bfd36bb6de44aa0082e13812eb6b2930c71584bea71b0398c2204d3a3d0f6fd",
+    "movedPromptBytes": 9606
+  },
+  "unavailable": [
+    {
+      "event": "input_blocked",
+      "sessionId": "invalid-resource-fixture",
+      "sessionFile": "<session:invalid-resource-session>",
+      "leafId": "00000067",
+      "source": "interactive",
+      "error": "ENOENT: no such file or directory, access '<scratch>/install-invalid-resources/skills/poteto-mode/SKILL.md'"
+    },
+    {
+      "event": "input_blocked",
+      "sessionId": "invalid-resource-fixture",
+      "sessionFile": "<session:invalid-resource-session>",
+      "leafId": "00000067",
+      "source": "interactive",
+      "error": "EACCES: permission denied, open '<scratch>/install-invalid-resources/skills/poteto-mode/SKILL.md'"
+    }
+  ],
+  "policyEvidence": {
+    "stableCompactPromptHash": true,
+    "changedBytesInvalidateCompactPrompt": true,
+    "moveInvalidatesPromptPath": true,
+    "missingAndUnreadableBlockBeforeProvider": true
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "piVersion": "0.84.1",
+  "modelCalls": "faux provider only; zero external model calls",
+  "assertions": {
+    "firstTaskDescendsFromEnableEntry": true,
+    "customEntriesFollowSessionBranches": true,
+    "branchAnchorPreservesTreeSelectionAcrossReopen": true,
+    "projectLedgerDoesNotFollowSessionBranches": true,
+    "forksAndClonesCopyActiveCustomEntryAncestry": true,
+    "newSessionStartsModeDisabled": true,
+    "workflowTransitionsAndConflictsObserved": true,
+    "compactPromptStableUntilInstructionIdentityChanges": true,
+    "missingAndUnreadableInstructionsBlockBeforeProvider": true,
+    "projectTrustIsNeitherPersistenceNorIsolation": true,
+    "atomicFailurePreservesPreviousBytes": true,
+    "delegationCloneWriteLeavesParentLedgerUnchanged": true
+  },
+  "artifacts": [
+    {
+      "path": "prompts/compact-changed.txt",
+      "bytes": 9340,
+      "sha256": "3b3dad3caa50c90a81535968da3a75db55cb38ffe43399b1a2bf5c6e1049c719"
+    },
+    {
+      "path": "prompts/compact-moved.txt",
+      "bytes": 9352,
+      "sha256": "11be3444e3902426bc3d8784736064daa2816595a2524b46c15f2032c0290484"
+    },
+    {
+      "path": "prompts/compact-stable.txt",
+      "bytes": 9340,
+      "sha256": "2edb3989cf81bfe1eae95c446257baab1e8fcdfcb449f015d6cedfc0fb5c2fbd"
+    },
+    {
+      "path": "prompts/full-changed.txt",
+      "bytes": 10134,
+      "sha256": "b307f9859b08a800b1280e62ac1ef3de494bec14d3593a0cf0ba5b082274ab45"
+    },
+    {
+      "path": "prompts/full-stable.txt",
+      "bytes": 10094,
+      "sha256": "6cc4660496693601613e27dd94eb99ffbcbd8c819d3e9541c02cab6ed4f1a9ff"
+    },
+    {
+      "path": "sessions/clone.jsonl",
+      "bytes": 23280,
+      "sha256": "09094a3f66178d57eb1a57da56e4cdb039c9f04033dce20279628e47fddd9fd5"
+    },
+    {
+      "path": "sessions/compact-prompt-session.jsonl",
+      "bytes": 2506,
+      "sha256": "775f4dc3729d9a60cb53a3f84d9c22ee04f47b1797d511cd0a28f335208faccd"
+    },
+    {
+      "path": "sessions/custom-only-clone.jsonl",
+      "bytes": 1024,
+      "sha256": "f3804e34b6e91de3771ce6f33cb37f4757e14891bbd8974c6c0ca2f153852c8c"
+    },
+    {
+      "path": "sessions/custom-only-source.jsonl",
+      "bytes": 1135,
+      "sha256": "abd013cc163480221195938fdba69bfeb4d26632c18dd8f49f4b061d24a43fe1"
+    },
+    {
+      "path": "sessions/full-prompt-session.jsonl",
+      "bytes": 2491,
+      "sha256": "da920b8eade5b078e2c41afcd6acceeb42ccc1073c5e4ca6df2aa2bb438aa120"
+    },
+    {
+      "path": "sessions/invalid-resource-session.jsonl",
+      "bytes": 1306,
+      "sha256": "428b9fa2127805a88af9ab6ea77658014c376593efb43dfcdc2d81c4f445f9d0"
+    },
+    {
+      "path": "sessions/moved-prompt-session.jsonl",
+      "bytes": 1287,
+      "sha256": "afe2135022ede0f016b8a9e4b8904da0ed6fb20d256b6de157d4a64ad3c6801f"
+    },
+    {
+      "path": "sessions/original.jsonl",
+      "bytes": 25059,
+      "sha256": "025dfc5a1db05d23c084b7a60a02a6153dbba6b859a900d84e35debb3d768c55"
+    },
+    {
+      "path": "sessions/untrusted.jsonl",
+      "bytes": 5096,
+      "sha256": "ec7771083be45ee6ad367c08669f1b62256d03fd94c6ee27de3db203e77f801c"
+    },
+    {
+      "path": "traces/alternatives.json",
+      "bytes": 1562,
+      "sha256": "5b18d7751fc03d4f783cf8a02aa8eb3f748ac3e23968531d2b060fa563d611cf"
+    },
+    {
+      "path": "traces/branch-reconstruction.json",
+      "bytes": 11324,
+      "sha256": "8d2ad7ee8cba14a7979fe39e560c2a1b23595cebad97881df80de729dbf7580e"
+    },
+    {
+      "path": "traces/lifecycle.json",
+      "bytes": 36000,
+      "sha256": "d37070d257c1446231235d4a5c2b1ed9b721e27f424fcac5e38543c1933e3647"
+    },
+    {
+      "path": "traces/pi-source-audit.json",
+      "bytes": 5753,
+      "sha256": "02dcef6fb25dd97caf812a53e5e0299355dcd01460f520ccb49e9aef4366c8c0"
+    },
+    {
+      "path": "traces/prompt-and-cache.json",
+      "bytes": 7818,
+      "sha256": "fbbe8f3424d3b5d5dd14a2004bbadd42c29126b6e7c2d4a8aaf4b3cb80616f8c"
+    },
+    {
+      "path": "traces/session-files.json",
+      "bytes": 3554,
+      "sha256": "c30e08e7e7b94814e6445204c06218bfba646b2cc6a47756bc3ff4ef993ded94"
+    },
+    {
+      "path": "traces/trust-atomicity-and-isolation.json",
+      "bytes": 1181,
+      "sha256": "b45bb5e0d8e501b7188456552c556cb458b664371003d4b789d97456a0f6729f"
+    },
+    {
+      "path": "traces/workflow-transitions.json",
+      "bytes": 9762,
+      "sha256": "e7c534d2d035508623e056234d48054620c7c02c98d91ff7eec24fbc382fa4fe"
+    }
+  ]
+}

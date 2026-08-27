@@ -1,0 +1,179 @@
+{
+  "package": "@earendil-works/pi-coding-agent",
+  "version": "0.84.1",
+  "consulted": [
+    {
+      "path": "README.md",
+      "bytes": 32252,
+      "sha256": "be8d46126ca8350453552dcbd0ea88e71d94070ccf90f919fc2f9672ed9449da"
+    },
+    {
+      "path": "docs/extensions.md",
+      "bytes": 120795,
+      "sha256": "2d186190be6fdebfcf23188f73f0819daa34b7496c95e590289b9f93d9e6a87b"
+    },
+    {
+      "path": "docs/sessions.md",
+      "bytes": 5340,
+      "sha256": "b4ed96521936b5b4ba464496d096bd6c345803f3fa63b5a647674af068cd83b2"
+    },
+    {
+      "path": "docs/session-format.md",
+      "bytes": 16744,
+      "sha256": "c0f25475ab08fb96e244e6bf433aeaa41b69bfb5a52de5c7b01b81c900a84a54"
+    },
+    {
+      "path": "docs/sdk.md",
+      "bytes": 36738,
+      "sha256": "a222313fd034381cccbfd57b156407462956e89d273c1d51a9136f29cf58682e"
+    },
+    {
+      "path": "docs/packages.md",
+      "bytes": 8784,
+      "sha256": "f0780d116586c15800685d8ef96c59e89d22db4a80c3c349763989e3f48151f9"
+    },
+    {
+      "path": "docs/security.md",
+      "bytes": 5318,
+      "sha256": "5df4b27e7b0db49f50807f0e5d8a77e6dc099c76adab6edf21c5b705ede6efab"
+    },
+    {
+      "path": "docs/containerization.md",
+      "bytes": 4522,
+      "sha256": "29ac379f744052adf301e744559cb43d0e6e84d1b04f4757f1710680991be10b"
+    },
+    {
+      "path": "docs/skills.md",
+      "bytes": 6897,
+      "sha256": "de38956dcdb3f060b62a891c23b5c0facc568d26039cd0addd6d5adfbed2762f"
+    },
+    {
+      "path": "docs/prompt-templates.md",
+      "bytes": 2966,
+      "sha256": "972bc0b5461d9140fd543b837abb9b4984e59be66182cbb4f72de894d916dbcb"
+    },
+    {
+      "path": "docs/settings.md",
+      "bytes": 13801,
+      "sha256": "afcb8d8d1a628f95b066356771a3bf9725f6d2d7a21397fb5a23935fdbd0680c"
+    },
+    {
+      "path": "docs/compaction.md",
+      "bytes": 18033,
+      "sha256": "c8ef30d39a4521308ff128208425d3bba2410ec81a4ac1d0bb8a0b27ce298b9c"
+    },
+    {
+      "path": "examples/extensions/README.md",
+      "bytes": 10000,
+      "sha256": "81e2e6e0a51e4b904979dcbc62fbe1a55613cdf6e10346af71c86be68bcde54a"
+    },
+    {
+      "path": "examples/extensions/todo.ts",
+      "bytes": 8848,
+      "sha256": "e46824d00217e25242c186d41837cc84ca81b23f978500323448502a9a424ee2"
+    },
+    {
+      "path": "examples/extensions/plan-mode/index.ts",
+      "bytes": 12135,
+      "sha256": "90fae53e2fada97165f7488520bd54f3cbfe5d2c7e4cfd3bd2aa07ee796e61e8"
+    },
+    {
+      "path": "examples/extensions/preset.ts",
+      "bytes": 14451,
+      "sha256": "7942b7f933f97bcc29024a87f8526969413ba6f87b0bec537648a2926a0a4e29"
+    },
+    {
+      "path": "examples/extensions/tools.ts",
+      "bytes": 3869,
+      "sha256": "5eaebc40cffe885fee25c95e3d8aec79cfbd595b6eac8ac5a6de6c4afec3d5d8"
+    },
+    {
+      "path": "examples/extensions/reload-runtime.ts",
+      "bytes": 1185,
+      "sha256": "911f26b872860a551572fa1d94d251ddd476d4ea9483b6052e9658d2784b38fc"
+    },
+    {
+      "path": "examples/extensions/project-trust.ts",
+      "bytes": 2131,
+      "sha256": "78781c1f2a1613cf31c02a29ff6a6abd86b60bdf34343465e46cd85c01491578"
+    },
+    {
+      "path": "examples/extensions/prompt-customizer.ts",
+      "bytes": 3061,
+      "sha256": "68ff1b2b7aca10a5ad4473a26e9453083fe2f9a7547eb9422302c6f1ef66719f"
+    },
+    {
+      "path": "examples/extensions/dynamic-resources/index.ts",
+      "bytes": 457,
+      "sha256": "dfbc49418fe46ebc9696fa335709df2ed0d4c4703da8c1ad0eb317d11fce8433"
+    },
+    {
+      "path": "examples/sdk/README.md",
+      "bytes": 4704,
+      "sha256": "434bdfebcb266bbe5c56fbbd13b0884f35d1663a526e8a174200d18c84a5bd2d"
+    },
+    {
+      "path": "examples/sdk/03-custom-prompt.ts",
+      "bytes": 1923,
+      "sha256": "d6db1f36a8e04466d9cbcc24ffb6fe0697858aa6c0e5013d5d90f12798314ef5"
+    },
+    {
+      "path": "examples/sdk/04-skills.ts",
+      "bytes": 1452,
+      "sha256": "4cbf189bf88d14155281349d4d39cc236066d98095aae2d184d4ba7267ab5e42"
+    },
+    {
+      "path": "examples/sdk/06-extensions.ts",
+      "bytes": 2658,
+      "sha256": "1bc4a4def55b4f740b08beb1432e9b18bc0f776542e7baf3602df1b921ed8ec3"
+    },
+    {
+      "path": "examples/sdk/11-sessions.ts",
+      "bytes": 1825,
+      "sha256": "538c7028bf6823c84be930eb6745731f2c87ba05a45df2d86d93e66f01674576"
+    },
+    {
+      "path": "examples/sdk/12-full-control.ts",
+      "bytes": 2031,
+      "sha256": "3cf794d470ddbde4504ae965d24a23c42378d1ac86033522e46907ac05518343"
+    },
+    {
+      "path": "examples/sdk/13-session-runtime.ts",
+      "bytes": 1889,
+      "sha256": "0e9f408720a561a62b2630eccb18ece49f9dba567dc65494757da0a91608827a"
+    },
+    {
+      "path": "dist/core/session-manager.js",
+      "bytes": 51187,
+      "sha256": "330d2981053679418571efe6ca3a4b02cf3e5af2e94efd40476d3535f74094ac"
+    },
+    {
+      "path": "dist/core/agent-session.js",
+      "bytes": 117734,
+      "sha256": "91e72d5497f665e731cbd79da6a6e826d8cae7d2ce156a7dee39f8ca205e32c8"
+    },
+    {
+      "path": "dist/core/agent-session-runtime.js",
+      "bytes": 13287,
+      "sha256": "9111bc651657e5bbc55288219dd2aec728af65f1bd0539132f09875408983c60"
+    },
+    {
+      "path": "dist/core/system-prompt.js",
+      "bytes": 5511,
+      "sha256": "63198312ca0d2e2d61a4f6930c8bb7614f075d084cd07e26bc3c6d59ee7c37c2"
+    },
+    {
+      "path": "dist/core/skills.js",
+      "bytes": 14697,
+      "sha256": "dce4478a3f0d7aaf02fc90fa5013ca671f4fe44c9be3e1753fa64fbf9ab7afcc"
+    }
+  ],
+  "observedPlatformFacts": {
+    "customEntriesHaveParentIds": true,
+    "customEntriesExcludedFromLlmContext": true,
+    "treeSelectionMovesSessionLeafNotProjectFiles": true,
+    "forkAndCloneUseNewSessionFilesWithParentSession": true,
+    "reloadRecreatesExtensionRuntime": true,
+    "projectTrustIsInputLoadingPolicyNotSandbox": true
+  }
+}

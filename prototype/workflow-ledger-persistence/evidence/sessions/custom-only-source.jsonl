@@ -1,0 +1,6 @@
+{"type":"session","version":3,"id":"session:custom-only-source","timestamp":"<session-created>","cwd":"<scratch>/project"}
+{"type":"message","id":"e001","parentId":null,"timestamp":"<entry-001>","message":{"role":"user","content":"custom-only fixture","timestamp":1}}
+{"type":"message","id":"e002","parentId":"e001","timestamp":"<entry-002>","message":{"role":"assistant","content":[{"type":"text","text":"fixture"}],"api":"poteto-fixture","provider":"poteto-fixture","model":"fixture-1","usage":{"input":0,"output":0,"cacheRead":0,"cacheWrite":0,"totalTokens":0,"cost":{"input":0,"output":0,"cacheRead":0,"cacheWrite":0,"total":0}},"stopReason":"stop","timestamp":2}}
+{"type":"custom","customType":"phase-state","data":{"id":"custom","status":"open","version":1},"id":"e003","parentId":"e002","timestamp":"<entry-003>"}
+{"type":"custom","customType":"phase-state","data":{"id":"custom","status":"completed","version":2},"id":"e004","parentId":"e003","timestamp":"<entry-004>"}
+{"type":"custom","customType":"phase-state","data":{"id":"custom","status":"cancelled","version":2},"id":"e005","parentId":"e003","timestamp":"<entry-005>"}

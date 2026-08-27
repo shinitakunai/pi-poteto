@@ -1,0 +1,312 @@
+{
+  "transitions": [
+    {
+      "label": "create-build",
+      "input": {
+        "action": "create",
+        "id": "build",
+        "title": "Build the vertical slice",
+        "notes": "prototype"
+      },
+      "details": {
+        "schemaVersion": 1,
+        "path": "<scratch>/project/.pi/poteto/workflows.json",
+        "beforeHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "afterHash": "2198a83270b67f85830e9f4348c526a5f649d4eeba6c120935ff299a894ec27b",
+        "bytes": 233,
+        "outcome": "created",
+        "action": "create",
+        "changed": true,
+        "phase": {
+          "id": "build",
+          "sequence": 1,
+          "title": "Build the vertical slice",
+          "notes": "prototype",
+          "status": "open",
+          "version": 1
+        }
+      }
+    },
+    {
+      "label": "update-build",
+      "input": {
+        "action": "update",
+        "id": "build",
+        "expectedVersion": 1,
+        "patch": {
+          "notes": "prototype verified"
+        }
+      },
+      "details": {
+        "schemaVersion": 1,
+        "path": "<scratch>/project/.pi/poteto/workflows.json",
+        "beforeHash": "2198a83270b67f85830e9f4348c526a5f649d4eeba6c120935ff299a894ec27b",
+        "afterHash": "2400fd43ad0e384b6fc8ec0e720be053b750767e262ab0ed8583f1938beaa5f7",
+        "bytes": 242,
+        "outcome": "updated",
+        "action": "update",
+        "changed": true,
+        "phase": {
+          "id": "build",
+          "sequence": 1,
+          "title": "Build the vertical slice",
+          "notes": "prototype verified",
+          "status": "open",
+          "version": 2
+        }
+      }
+    },
+    {
+      "label": "complete-build",
+      "input": {
+        "action": "complete",
+        "id": "build",
+        "expectedVersion": 2
+      },
+      "details": {
+        "schemaVersion": 1,
+        "path": "<scratch>/project/.pi/poteto/workflows.json",
+        "beforeHash": "2400fd43ad0e384b6fc8ec0e720be053b750767e262ab0ed8583f1938beaa5f7",
+        "afterHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482",
+        "bytes": 247,
+        "outcome": "completed",
+        "action": "complete",
+        "changed": true,
+        "phase": {
+          "id": "build",
+          "sequence": 1,
+          "title": "Build the vertical slice",
+          "notes": "prototype verified",
+          "status": "completed",
+          "version": 3
+        }
+      }
+    },
+    {
+      "label": "complete-build-repeat",
+      "input": {
+        "action": "complete",
+        "id": "build",
+        "expectedVersion": 2
+      },
+      "details": {
+        "schemaVersion": 1,
+        "path": "<scratch>/project/.pi/poteto/workflows.json",
+        "beforeHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482",
+        "afterHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482",
+        "bytes": 247,
+        "outcome": "unchanged",
+        "action": "complete",
+        "changed": false,
+        "phase": {
+          "id": "build",
+          "sequence": 1,
+          "title": "Build the vertical slice",
+          "notes": "prototype verified",
+          "status": "completed",
+          "version": 3
+        }
+      }
+    },
+    {
+      "label": "create-review",
+      "input": {
+        "action": "create",
+        "id": "review",
+        "title": "Review the vertical slice"
+      },
+      "details": {
+        "schemaVersion": 1,
+        "path": "<scratch>/project/.pi/poteto/workflows.json",
+        "beforeHash": "432e910a92f8d785f83df4244e4d84c77b9379077fd8fa3adc320b8bf20a2482",
+        "afterHash": "e4e29409ce60ddf8f38d71d7451f04e2188fe68013a2ccf571c541d65b142847",
+        "bytes": 390,
+        "outcome": "created",
+        "action": "create",
+        "changed": true,
+        "phase": {
+          "id": "review",
+          "sequence": 2,
+          "title": "Review the vertical slice",
+          "status": "open",
+          "version": 1
+        }
+      }
+    },
+    {
+      "label": "cancel-review",
+      "input": {
+        "action": "cancel",
+        "id": "review",
+        "expectedVersion": 1
+      },
+      "details": {
+        "schemaVersion": 1,
+        "path": "<scratch>/project/.pi/poteto/workflows.json",
+        "beforeHash": "e4e29409ce60ddf8f38d71d7451f04e2188fe68013a2ccf571c541d65b142847",
+        "afterHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+        "bytes": 395,
+        "outcome": "cancelled",
+        "action": "cancel",
+        "changed": true,
+        "phase": {
+          "id": "review",
+          "sequence": 2,
+          "title": "Review the vertical slice",
+          "status": "cancelled",
+          "version": 2
+        }
+      }
+    },
+    {
+      "label": "terminal-conflict",
+      "input": {
+        "action": "update",
+        "id": "build",
+        "expectedVersion": 3,
+        "patch": {
+          "title": "Changed too late"
+        }
+      },
+      "details": {
+        "schemaVersion": 1,
+        "path": "<scratch>/project/.pi/poteto/workflows.json",
+        "beforeHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+        "afterHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+        "bytes": 395,
+        "outcome": "conflict",
+        "action": "update",
+        "reason": "terminal-phase",
+        "expectedVersion": 3,
+        "actualVersion": 3,
+        "phase": {
+          "id": "build",
+          "sequence": 1,
+          "title": "Build the vertical slice",
+          "notes": "prototype verified",
+          "status": "completed",
+          "version": 3
+        },
+        "changed": false
+      }
+    },
+    {
+      "label": "list-phases",
+      "input": {
+        "action": "list"
+      },
+      "details": {
+        "schemaVersion": 1,
+        "path": "<scratch>/project/.pi/poteto/workflows.json",
+        "beforeHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+        "afterHash": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+        "bytes": 395,
+        "outcome": "listed",
+        "action": "list",
+        "changed": false,
+        "phases": [
+          {
+            "id": "build",
+            "sequence": 1,
+            "title": "Build the vertical slice",
+            "notes": "prototype verified",
+            "status": "completed",
+            "version": 3
+          },
+          {
+            "id": "review",
+            "sequence": 2,
+            "title": "Review the vertical slice",
+            "status": "cancelled",
+            "version": 2
+          }
+        ]
+      }
+    }
+  ],
+  "finalLedger": {
+    "schemaVersion": 1,
+    "nextSequence": 3,
+    "phases": [
+      {
+        "id": "build",
+        "sequence": 1,
+        "title": "Build the vertical slice",
+        "notes": "prototype verified",
+        "status": "completed",
+        "version": 3
+      },
+      {
+        "id": "review",
+        "sequence": 2,
+        "title": "Review the vertical slice",
+        "status": "cancelled",
+        "version": 2
+      }
+    ]
+  },
+  "finalLedgerFile": {
+    "path": "<scratch>/project/.pi/poteto/workflows.json",
+    "bytes": 395,
+    "sha256": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+    "content": "{\n  \"schemaVersion\": 1,\n  \"nextSequence\": 3,\n  \"phases\": [\n    {\n      \"id\": \"build\",\n      \"sequence\": 1,\n      \"title\": \"Build the vertical slice\",\n      \"notes\": \"prototype verified\",\n      \"status\": \"completed\",\n      \"version\": 3\n    },\n    {\n      \"id\": \"review\",\n      \"sequence\": 2,\n      \"title\": \"Review the vertical slice\",\n      \"status\": \"cancelled\",\n      \"version\": 2\n    }\n  ]\n}\n"
+  },
+  "racingWriters": [
+    {
+      "ok": true,
+      "result": {
+        "schemaVersion": 1,
+        "path": "<scratch>/conflict-project/.pi/poteto/workflows.json",
+        "beforeHash": "a5997ef56a3c4663dbd2dc0314f7a7e710905b48ee948955a1738b27592c343c",
+        "afterHash": "ff4bd29d10aa0f495f82f000df19acc10b6a98a3288f9426798dc19d864368cf",
+        "bytes": 188,
+        "outcome": "updated",
+        "action": "update",
+        "changed": true,
+        "phase": {
+          "id": "race",
+          "sequence": 1,
+          "title": "Writer A",
+          "status": "open",
+          "version": 2
+        }
+      }
+    },
+    {
+      "ok": true,
+      "result": {
+        "schemaVersion": 1,
+        "path": "<scratch>/conflict-project/.pi/poteto/workflows.json",
+        "beforeHash": "ff4bd29d10aa0f495f82f000df19acc10b6a98a3288f9426798dc19d864368cf",
+        "afterHash": "ff4bd29d10aa0f495f82f000df19acc10b6a98a3288f9426798dc19d864368cf",
+        "bytes": 188,
+        "outcome": "conflict",
+        "action": "update",
+        "reason": "version-mismatch",
+        "expectedVersion": 1,
+        "actualVersion": 2,
+        "phase": {
+          "id": "race",
+          "sequence": 1,
+          "title": "Writer A",
+          "status": "open",
+          "version": 2
+        },
+        "changed": false
+      }
+    }
+  ],
+  "racingFinalFile": {
+    "bytes": 188,
+    "sha256": "ff4bd29d10aa0f495f82f000df19acc10b6a98a3288f9426798dc19d864368cf",
+    "content": "{\n  \"schemaVersion\": 1,\n  \"nextSequence\": 2,\n  \"phases\": [\n    {\n      \"id\": \"race\",\n      \"sequence\": 1,\n      \"title\": \"Writer A\",\n      \"status\": \"open\",\n      \"version\": 2\n    }\n  ]\n}\n"
+  },
+  "atomicFailure": {
+    "error": "injected failure before atomic rename",
+    "beforeBytes": 188,
+    "beforeSha256": "88fa611e01dcad48cfa023008dc124a400b7923005026994481630787f190698",
+    "afterBytes": 188,
+    "afterSha256": "88fa611e01dcad48cfa023008dc124a400b7923005026994481630787f190698",
+    "bytesPreserved": true
+  }
+}

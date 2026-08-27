@@ -1,0 +1,22 @@
+{
+  "trustedWorkflowFile": {
+    "path": "<scratch>/project/.pi/poteto/workflows.json",
+    "sha256": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead"
+  },
+  "untrusted": {
+    "modeRestored": true,
+    "workflowOutcome": "untrusted",
+    "ledgerUnchanged": true,
+    "builtInReadStillSawLedger": true,
+    "interpretation": "Trust gates Poteto's project-ledger adapter. It does not persist mode and it does not sandbox built-in tools."
+  },
+  "fileBoundaries": {
+    "settingsBeforeSha256": "218589323cbe80b7ed077e3ee36f1663e7cb5f8f4e4ad02c938ad8a5c2c5a6b9",
+    "settingsAfterSha256": "218589323cbe80b7ed077e3ee36f1663e7cb5f8f4e4ad02c938ad8a5c2c5a6b9",
+    "delegationOutputBeforeSha256": "dd7e50bc8c235fb34222286d9a920ce65036b1a28aa23c71d81719f5230aedc5",
+    "delegationOutputAfterSha256": "dd7e50bc8c235fb34222286d9a920ce65036b1a28aa23c71d81719f5230aedc5",
+    "parentLedgerBeforeArmSha256": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+    "parentLedgerAfterArmSha256": "d4fd288eda9d4ed24bc5b7f4deef567b8725e94ea1a5bfde1cb9c17a4e867ead",
+    "armLedgerSha256": "64583f6652fd5ad502cbf8cb13c0b19f1720f61088f5750ababbb7073cfa7ecc"
+  }
+}
