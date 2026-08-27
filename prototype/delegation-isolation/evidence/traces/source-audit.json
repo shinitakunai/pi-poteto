@@ -1,0 +1,218 @@
+{
+  "pi": {
+    "package": "@earendil-works/pi-coding-agent",
+    "version": "0.84.1",
+    "root": "<home>/.nvm/versions/node/v23.9.0/lib/node_modules/@earendil-works/pi-coding-agent",
+    "consultedSources": [
+      {
+        "path": "README.md",
+        "sha256": "be8d46126ca8350453552dcbd0ea88e71d94070ccf90f919fc2f9672ed9449da",
+        "bytes": 32252
+      },
+      {
+        "path": "docs/extensions.md",
+        "sha256": "2d186190be6fdebfcf23188f73f0819daa34b7496c95e590289b9f93d9e6a87b",
+        "bytes": 120795
+      },
+      {
+        "path": "docs/packages.md",
+        "sha256": "f0780d116586c15800685d8ef96c59e89d22db4a80c3c349763989e3f48151f9",
+        "bytes": 8784
+      },
+      {
+        "path": "docs/skills.md",
+        "sha256": "de38956dcdb3f060b62a891c23b5c0facc568d26039cd0addd6d5adfbed2762f",
+        "bytes": 6897
+      },
+      {
+        "path": "docs/sdk.md",
+        "sha256": "a222313fd034381cccbfd57b156407462956e89d273c1d51a9136f29cf58682e",
+        "bytes": 36738
+      },
+      {
+        "path": "docs/environment-variables.md",
+        "sha256": "2c059009b9cc591d003482527e41da4c6b4ba95374698d0efe745d13f7c5625f",
+        "bytes": 4014
+      },
+      {
+        "path": "docs/security.md",
+        "sha256": "5df4b27e7b0db49f50807f0e5d8a77e6dc099c76adab6edf21c5b705ede6efab",
+        "bytes": 5318
+      },
+      {
+        "path": "docs/containerization.md",
+        "sha256": "29ac379f744052adf301e744559cb43d0e6e84d1b04f4757f1710680991be10b",
+        "bytes": 4522
+      },
+      {
+        "path": "docs/json.md",
+        "sha256": "ee5c5509cfe537744a8617503ba0e5ec3aebb827385f2567e56e16110e012516",
+        "bytes": 3387
+      },
+      {
+        "path": "docs/models.md",
+        "sha256": "3ab68dd46af081d3a11a2d705048f2fbde93a87e29891c677191e24cec2840f3",
+        "bytes": 23742
+      },
+      {
+        "path": "examples/extensions/README.md",
+        "sha256": "81e2e6e0a51e4b904979dcbc62fbe1a55613cdf6e10346af71c86be68bcde54a",
+        "bytes": 10000
+      },
+      {
+        "path": "examples/extensions/subagent/README.md",
+        "sha256": "b796076a5915e20c40ed8a61157764c4dcf789a9eeeeead4273968e24be7a1ef",
+        "bytes": 6111
+      },
+      {
+        "path": "examples/extensions/subagent/agents.ts",
+        "sha256": "e1ab7addbd4c0dcd11a2acd11ad21e1aef8b91d61c0a2216f8b6c29a0bfde904",
+        "bytes": 3363
+      },
+      {
+        "path": "examples/extensions/subagent/index.ts",
+        "sha256": "d7f717bcdc6d335363ea3719dcb3fcfc0b5ee791eae81e3f803af2ff0d0d22a4",
+        "bytes": 35092
+      },
+      {
+        "path": "examples/extensions/sandbox/index.ts",
+        "sha256": "b5e527aac27254002f27b8bb9de7bc62e242e39eeb7c963683096039e0aa173e",
+        "bytes": 8983
+      },
+      {
+        "path": "examples/extensions/sandbox/package.json",
+        "sha256": "b0ee9691ef67ea115e8370879b33e9fa8d26f6311911cc81346f976de307d724",
+        "bytes": 344
+      },
+      {
+        "path": "examples/extensions/gondolin/index.ts",
+        "sha256": "9a9897639de8127a2abe6bb0d00f0005cd9e9cf9d51fd15893a827e67326bf62",
+        "bytes": 16647
+      },
+      {
+        "path": "examples/extensions/gondolin/package.json",
+        "sha256": "9a01ebda676ede60d56c27c4e73d103543e68e8dd080a636db29ad61b1828252",
+        "bytes": 340
+      },
+      {
+        "path": "examples/extensions/truncated-tool.ts",
+        "sha256": "4ed5fbeb6da53eab8d1e04721d77961b8d1b3bf5e11d1512a17fc5a3f58f9955",
+        "bytes": 6490
+      },
+      {
+        "path": "examples/extensions/permission-gate.ts",
+        "sha256": "e32086ba9dd9b4ba0fd308b65241d9affa0b5ecd3f90ef7ea1b9f2b30cab8cc1",
+        "bytes": 1019
+      },
+      {
+        "path": "examples/extensions/protected-paths.ts",
+        "sha256": "9ca66b1f3b1b9a61cc5ddc660f92cca2ea66c4264a1bdb6b00e0da5844399fe2",
+        "bytes": 808
+      },
+      {
+        "path": "examples/extensions/bash-spawn-hook.ts",
+        "sha256": "c79c87653e20ac6bd9f4813aa4bb01a483b3637700fa2edda220703958532662",
+        "bytes": 696
+      },
+      {
+        "path": "examples/extensions/dynamic-resources/index.ts",
+        "sha256": "dfbc49418fe46ebc9696fa335709df2ed0d4c4703da8c1ad0eb317d11fce8433",
+        "bytes": 457
+      },
+      {
+        "path": "dist/modes/print-mode.js",
+        "sha256": "f2eb170b9620c1d37e68b788ff71257a4402a23e7f3999575feee8e5d9e13b3f",
+        "bytes": 5372
+      },
+      {
+        "path": "dist/core/tools/bash.js",
+        "sha256": "fda4002e5b82f5a93bc9ffb1a3bcc365362dd07cc6b016a55e1448765e541258",
+        "bytes": 18109
+      },
+      {
+        "path": "dist/utils/shell.js",
+        "sha256": "c418c465d20567b64c5695b8c4401213e20afd0d5767c9d93f630c421b888c9d",
+        "bytes": 7239
+      }
+    ]
+  },
+  "bundledSubagent": {
+    "indexSha256": "d7f717bcdc6d335363ea3719dcb3fcfc0b5ee791eae81e3f803af2ff0d0d22a4",
+    "agentsSha256": "e1ab7addbd4c0dcd11a2acd11ad21e1aef8b91d61c0a2216f8b6c29a0bfde904",
+    "observations": {
+      "maxConcurrency": {
+        "line": 34,
+        "text": "const MAX_CONCURRENCY = 4;"
+      },
+      "parallelOnlyCap": {
+        "line": 36,
+        "text": "const PER_TASK_OUTPUT_CAP = 50 * 1024;"
+      },
+      "optionalModel": {
+        "line": 295,
+        "text": "if (agent.model) args.push(\"--model\", agent.model);"
+      },
+      "optionalTools": {
+        "line": 296,
+        "text": "if (agent.tools && agent.tools.length > 0) args.push(\"--tools\", agent.tools.join(\",\"));"
+      },
+      "promptPathPassedAsText": {
+        "line": 327,
+        "text": "args.push(\"--append-system-prompt\", tmpPromptPath);"
+      },
+      "childSpawn": {
+        "line": 335,
+        "text": "const proc = spawn(invocation.command, invocation.args, {"
+      },
+      "directTermOnly": {
+        "line": 402,
+        "text": "proc.kill(\"SIGTERM\");"
+      },
+      "ineffectiveEscalationGuard": {
+        "line": 404,
+        "text": "if (!proc.killed) proc.kill(\"SIGKILL\");"
+      },
+      "parallelTruncationCall": {
+        "line": 649,
+        "text": "const output = truncateParallelOutput(getResultOutput(r));"
+      },
+      "returnedIsErrorProperty": {
+        "line": 572,
+        "text": "isError: true,"
+      }
+    },
+    "absentByFullSourceCheck": {
+      "thinkingFlag": true,
+      "detachedProcessGroup": true,
+      "packageRelativeImportMetaDiscovery": true,
+      "checkoutProvisioning": true,
+      "retainedOutputFile": true,
+      "osSandbox": true
+    }
+  },
+  "sanitizedPiChildTermination": {
+    "printModeSigtermCleanup": {
+      "line": 38,
+      "text": "killTrackedDetachedChildren();"
+    },
+    "bashUsesDetachedGroup": {
+      "line": 60,
+      "text": "detached: process.platform !== \"win32\","
+    },
+    "bashTracksChildGroup": {
+      "line": 70,
+      "text": "trackDetachedChildPid(child.pid);"
+    },
+    "trackedGroupKill": {
+      "line": 189,
+      "text": "process.kill(-pid, \"SIGKILL\");"
+    },
+    "interpretation": "A graceful SIGTERM lets Pi print mode kill tracked built-in bash process groups before exit; the outer Poteto supervisor still needs its own grace/escalation and group verification."
+  },
+  "installedGeneric": {
+    "present": true,
+    "indexSha256": "d7f717bcdc6d335363ea3719dcb3fcfc0b5ee791eae81e3f803af2ff0d0d22a4",
+    "agentsSha256": "e1ab7addbd4c0dcd11a2acd11ad21e1aef8b91d61c0a2216f8b6c29a0bfde904",
+    "byteIdenticalToBundledExample": true
+  }
+}

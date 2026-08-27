@@ -1,0 +1,29 @@
+{
+  "strategy": "Resolve package-owned resources from import.meta.url, never cwd or ~/.pi/agent/agents.",
+  "probes": [
+    {
+      "installation": "Pi local-path layout (source used in place)",
+      "packageRoot": "<repo>/prototype/delegation-isolation/package-fixture",
+      "rolePath": "<repo>/prototype/delegation-isolation/package-fixture/roles/probe/SKILL.md",
+      "roleRelativePath": "roles/probe/SKILL.md",
+      "roleContentSha256": "5591a99096a8dfedd4af9cce0013b7c2c640a68ec23385b5ce735d6433a50444",
+      "resourceInsidePackage": true
+    },
+    {
+      "installation": "Git clone layout",
+      "packageRoot": "<scratch>/resource-git-install",
+      "rolePath": "<scratch>/resource-git-install/roles/probe/SKILL.md",
+      "roleRelativePath": "roles/probe/SKILL.md",
+      "roleContentSha256": "5591a99096a8dfedd4af9cce0013b7c2c640a68ec23385b5ce735d6433a50444",
+      "resourceInsidePackage": true
+    },
+    {
+      "installation": "npm packed-tarball/node_modules layout",
+      "packageRoot": "<scratch>/resource-npm-install/node_modules/@poteto-prototype/delegation-resource-fixture",
+      "rolePath": "<scratch>/resource-npm-install/node_modules/@poteto-prototype/delegation-resource-fixture/roles/probe/SKILL.md",
+      "roleRelativePath": "roles/probe/SKILL.md",
+      "roleContentSha256": "5591a99096a8dfedd4af9cce0013b7c2c640a68ec23385b5ce735d6433a50444",
+      "resourceInsidePackage": true
+    }
+  ]
+}

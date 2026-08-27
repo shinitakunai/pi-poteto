@@ -1,0 +1,91 @@
+{
+  "result": {
+    "schemaVersion": 1,
+    "id": "cancel-tree",
+    "status": "cancelled",
+    "target": {
+      "source": "inherit-parent",
+      "provider": "fixture-provider",
+      "model": "fixture-model",
+      "thinkingLevel": "low"
+    },
+    "task": "wait forever with descendants",
+    "cwd": "<repo>",
+    "output": {
+      "preview": "",
+      "truncated": false,
+      "totalBytes": 0,
+      "totalLines": 0,
+      "previewBytes": 0,
+      "previewLines": 0,
+      "fullOutputPath": "<evidence>/runs/cancel-tree/full-output.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rawEventsPath": "<evidence>/runs/cancel-tree/events.jsonl",
+      "stderrPath": "<evidence>/runs/cancel-tree/stderr.txt"
+    },
+    "usage": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "totalTokens": 0,
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "total": 0
+      }
+    },
+    "exit": {
+      "code": null,
+      "signal": "SIGTERM",
+      "stopReason": null,
+      "errorMessage": null,
+      "stderr": ""
+    },
+    "termination": {
+      "processGroup": "detached-posix-group",
+      "signalsSent": [
+        "SIGTERM",
+        "SIGKILL"
+      ],
+      "processTreeGoneAfterCancellation": true
+    },
+    "invocation": {
+      "command": "<node>",
+      "args": [
+        "<repo>/prototype/delegation-isolation/fixtures/fake-pi.mjs",
+        "--mode",
+        "json",
+        "-p",
+        "--no-session",
+        "--no-extensions",
+        "--no-skills",
+        "--skill",
+        "<repo>/prototype/delegation-isolation/package-fixture/roles/probe/SKILL.md",
+        "--append-system-prompt",
+        "---\nname: poteto-prototype-probe\ndescription: Deterministic package-resource probe used only by the delegation prototype.\n---\n\n# Prototype probe\n\nReturn the task result without modifying the workspace.\n",
+        "--no-prompt-templates",
+        "--no-context-files",
+        "--no-approve",
+        "--tools",
+        "read,grep,find,ls",
+        "--model",
+        "fixture-provider/fixture-model",
+        "--thinking",
+        "low"
+      ],
+      "stdin": "Task: wait forever with descendants"
+    }
+  },
+  "processTree": {
+    "membersObserved": [
+      "root",
+      "child",
+      "grandchild"
+    ],
+    "allMembersDead": true,
+    "heartbeatStopped": true
+  }
+}

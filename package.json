@@ -1,0 +1,9 @@
+{
+  "name": "pi-poteto-delegation-prototype",
+  "private": true,
+  "version": "0.0.0-prototype",
+  "type": "module",
+  "scripts": {
+    "prototype": "node prototype/delegation-isolation/run.mjs"
+  }
+}

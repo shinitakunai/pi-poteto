@@ -1,0 +1,40 @@
+{
+  "argv": [
+    "--mode",
+    "json",
+    "-p",
+    "--no-session",
+    "--no-extensions",
+    "--no-skills",
+    "--skill",
+    "/Users/ace/pi-poteto/prototype/delegation-isolation/package-fixture/roles/probe/SKILL.md",
+    "--append-system-prompt",
+    "---\nname: poteto-prototype-probe\ndescription: Deterministic package-resource probe used only by the delegation prototype.\n---\n\n# Prototype probe\n\nReturn the task result without modifying the workspace.\n",
+    "--no-prompt-templates",
+    "--no-context-files",
+    "--no-approve",
+    "--tools",
+    "read,grep,find,ls",
+    "--model",
+    "gateway/team/model:v2",
+    "--thinking",
+    "max"
+  ],
+  "cwd": "/Users/ace/pi-poteto",
+  "selectedModel": "gateway/team/model:v2",
+  "selectedThinkingLevel": "max",
+  "selectedTools": [
+    "read",
+    "grep",
+    "find",
+    "ls"
+  ],
+  "selectedSkill": "/Users/ace/pi-poteto/prototype/delegation-isolation/package-fixture/roles/probe/SKILL.md",
+  "appendedSystemPrompt": "---\nname: poteto-prototype-probe\ndescription: Deterministic package-resource probe used only by the delegation prototype.\n---\n\n# Prototype probe\n\nReturn the task result without modifying the workspace.\n",
+  "stdinPrompt": "Task: prove explicit target",
+  "inheritedSessionEnvironment": {
+    "PI_PROVIDER": "stale-provider",
+    "PI_MODEL": "stale-model",
+    "PI_REASONING_LEVEL": "off"
+  }
+}

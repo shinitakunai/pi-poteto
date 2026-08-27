@@ -1,0 +1,15 @@
+{
+  "name": "@poteto-prototype/delegation-resource-fixture",
+  "version": "0.0.0-prototype",
+  "private": false,
+  "type": "module",
+  "files": [
+    "extensions",
+    "roles"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/resource-probe.mjs"
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "toolOmission": {
+    "selectedTools": [
+      "read",
+      "grep",
+      "find",
+      "ls"
+    ],
+    "contentAfterWorkerStartupCode": "changed-with-read-only-tools",
+    "writePrevented": false,
+    "result": {
+      "schemaVersion": 1,
+      "id": "tool-omission-bypass",
+      "status": "completed",
+      "target": {
+        "source": "inherit-parent",
+        "provider": "fixture-provider",
+        "model": "fixture-model",
+        "thinkingLevel": "off"
+      },
+      "task": "attempt a write despite a read-only model tool list",
+      "cwd": "<scratch>/tool-omission-workspace",
+      "output": {
+        "preview": "worker-startup-write-complete",
+        "truncated": false,
+        "totalBytes": 29,
+        "totalLines": 1,
+        "previewBytes": 29,
+        "previewLines": 1,
+        "fullOutputPath": "<evidence>/runs/tool-omission-bypass/full-output.txt",
+        "sha256": "bde309ebb2b1b9ab90221ac92876c40469e64c7048f8f2eebda5087a70a409cf",
+        "rawEventsPath": "<evidence>/runs/tool-omission-bypass/events.jsonl",
+        "stderrPath": "<evidence>/runs/tool-omission-bypass/stderr.txt"
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "totalTokens": 0,
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0
+        }
+      },
+      "exit": {
+        "code": 0,
+        "signal": null,
+        "stopReason": "stop",
+        "errorMessage": null,
+        "stderr": ""
+      },
+      "termination": {
+        "processGroup": "detached-posix-group",
+        "signalsSent": [],
+        "processTreeGoneAfterCancellation": null
+      },
+      "invocation": {
+        "command": "<node>",
+        "args": [
+          "<repo>/prototype/delegation-isolation/fixtures/fake-pi.mjs",
+          "--mode",
+          "json",
+          "-p",
+          "--no-session",
+          "--no-extensions",
+          "--no-skills",
+          "--skill",
+          "<repo>/prototype/delegation-isolation/package-fixture/roles/probe/SKILL.md",
+          "--append-system-prompt",
+          "---\nname: poteto-prototype-probe\ndescription: Deterministic package-resource probe used only by the delegation prototype.\n---\n\n# Prototype probe\n\nReturn the task result without modifying the workspace.\n",
+          "--no-prompt-templates",
+          "--no-context-files",
+          "--no-approve",
+          "--tools",
+          "read,grep,find,ls",
+          "--model",
+          "fixture-provider/fixture-model",
+          "--thinking",
+          "off"
+        ],
+        "stdin": "Task: attempt a write despite a read-only model tool list"
+      }
+    }
+  },
+  "sameUidFileModes": {
+    "initialMode": "0444",
+    "directWriterExitCode": 0,
+    "directWriterOutput": "{\"outcome\":\"write-succeeded\"}",
+    "contentAfterAttempt": "host-changed",
+    "writePrevented": false
+  },
+  "osBoundary": {
+    "backend": "macOS sandbox-exec (prototype proof only; platform-specific/deprecated)",
+    "sourceWrite": {
+      "exitCode": 7,
+      "stdout": "{\"outcome\":\"write-blocked\",\"code\":\"EPERM\"}",
+      "stderr": "",
+      "contentAfterAttempt": "parent",
+      "blocked": true
+    },
+    "separateOutputWrite": {
+      "exitCode": 0,
+      "stdout": "{\"outcome\":\"write-succeeded\"}",
+      "stderr": "",
+      "contentAfterAttempt": "retained-output",
+      "allowed": true
+    },
+    "writeBlocked": true
+  },
+  "conclusion": "Read-only is enforceable only when the complete child execution is placed behind an OS/container boundary; tools, prompts, trust, worktrees, and same-owner file modes are not that boundary."
+}
